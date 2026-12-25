@@ -6,5 +6,25 @@ internal class Program
 {
     static void Main(string[] args)
     {
+        #region Question 1
+        // Create a one-dimensional array double[] prices with the values 25.5, 40.0, 33.75. Print
+        // the second price (index 1).
+        {
+            double[] prices = { 25.5, 40.0, 33.75 };
+            Console.WriteLine($"second price (index 1): {prices[1]}");
+        }
+        #endregion
+    #region Question 10 helpers
+    private static void PrintBookInfo(string title, int pages = 300) =>
+        Console.WriteLine($"Book info: {title}, {pages} pages");
+    #endregion
+    #region Question 12 helpers
+    private static void PrintAllTitles(params string[] titles)
+    {
+        foreach (string title in titles)
+            Console.WriteLine(title);
     }
+    #endregion
+
+
 }
