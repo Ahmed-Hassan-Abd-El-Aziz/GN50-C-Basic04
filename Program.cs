@@ -74,6 +74,17 @@ internal class Program
             Console.WriteLine($"after AddBonusPagesByRef(ref pages): {pages} (changed - ref passes the variable)");
         }
         #endregion
+        #region Question 8
+        // Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new
+        // array { 10.0, 12.5, 15.0 }. Call it with your prices array and print prices.Length
+        // afterward.
+        {
+            static void ReplaceArray(ref double[] prices) => prices = new[] { 10.0, 12.5, 15.0 };
+            double[] prices = { 25.5, 40.0 };
+            ReplaceArray(ref prices);
+            Console.WriteLine($"prices.Length after ReplaceArray: {prices.Length}");
+        }
+        #endregion
     #region Question 10 helpers
     private static void PrintBookInfo(string title, int pages = 300) =>
         Console.WriteLine($"Book info: {title}, {pages} pages");
