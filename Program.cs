@@ -116,6 +116,27 @@ internal class Program
         }
         #endregion
 
+        #region Question 12
+        // Write a method PrintAllTitles(params string[] titles) that prints each title on its own
+        // line. Call it with no arguments and then with three titles.
+        {
+            PrintAllTitles();
+            PrintAllTitles("Clean Code", "Refactoring", "The Pragmatic Programmer");
+            
+            static void PrintAllTitles(params string[] titles)
+            {
+                if (titles.Length == 0)
+                {
+                    Console.WriteLine("(no titles passed)");
+                    return;
+                }
+                foreach (string title in titles)
+                    Console.WriteLine(title);
+            }
+        }
+        #endregion
+
+
 
     }
 
