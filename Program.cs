@@ -30,6 +30,14 @@ internal class Program
             PrintWelcomeMessage();
         }
         #endregion
+        #region Question 4
+        // Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it
+        // with "Clean Code".
+        {
+            static void PrintBookTitle(string title) => Console.WriteLine("Book title: " + title);
+            PrintBookTitle("Clean Code");
+        }
+        #endregion
     #region Question 10 helpers
     private static void PrintBookInfo(string title, int pages = 300) =>
         Console.WriteLine($"Book info: {title}, {pages} pages");
