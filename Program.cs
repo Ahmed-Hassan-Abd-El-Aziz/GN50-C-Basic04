@@ -108,6 +108,14 @@ internal class Program
         }
         #endregion
 
+        #region Question 11
+        // Write a method PrintAllTitles(params string[] titles) that prints each title on its own
+        // line. Call it with three book titles.
+        {
+            PrintBookInfo(pages: 464, title: "Clean Code");
+        }
+        #endregion
+
 
     }
 
