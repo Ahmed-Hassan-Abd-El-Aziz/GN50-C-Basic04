@@ -22,6 +22,14 @@ internal class Program
             Console.WriteLine($"copies on shelf 1, slot 0: {shelfCopies[1, 0]}");
         }
         #endregion
+        #region Question 3
+        // Write a method called PrintWelcomeMessage that takes no parameters and prints "Welcome to
+        // the Library!". Call it from Main.
+        {
+            static void PrintWelcomeMessage() => Console.WriteLine("Welcome to the Library!");
+            PrintWelcomeMessage();
+        }
+        #endregion
     #region Question 10 helpers
     private static void PrintBookInfo(string title, int pages = 300) =>
         Console.WriteLine($"Book info: {title}, {pages} pages");
