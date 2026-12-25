@@ -99,6 +99,15 @@ internal class Program
         }
         #endregion
 
+        #region Question 10
+        // Using the PrintBookInfo method from the question above, call it by naming the parameters,
+        // passing pages before title.
+        {
+            PrintBookInfo("Clean Code");
+            PrintBookInfo("Refactoring", 448);
+        }
+        #endregion
+
 
     }
 
