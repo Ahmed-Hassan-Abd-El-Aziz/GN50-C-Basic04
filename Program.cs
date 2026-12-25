@@ -38,6 +38,18 @@ internal class Program
             PrintBookTitle("Clean Code");
         }
         #endregion
+        #region Question 5
+        // Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+        // int pages = 400; and print pages afterward. What do you expect to see, and why?
+        {
+            // Expected: 400. int is a value type, so the method receives a copy and the caller's
+            // variable is untouched.
+            static void AddBonusPages(int pages) => pages += 50;
+            int pages = 400;
+            AddBonusPages(pages);
+            Console.WriteLine($"after AddBonusPages(pages): {pages} (unchanged - the method got a copy)");
+        }
+        #endregion
     #region Question 10 helpers
     private static void PrintBookInfo(string title, int pages = 300) =>
         Console.WriteLine($"Book info: {title}, {pages} pages");
