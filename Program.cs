@@ -40,6 +40,16 @@ internal class Program
         }
         #endregion
 
+        #region Question 5
+        // Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+        // int pages = 400; and print pages afterward. What do you expect to see, and why?
+        {
+            int pages = 400;
+            AddBonusPages(pages);
+            Console.WriteLine($"after AddBonusPages(pages): pages = {pages} (unchanged, it was a copy)");
+        }
+        #endregion
+
 
     }
 
