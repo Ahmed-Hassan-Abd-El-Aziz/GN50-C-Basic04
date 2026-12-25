@@ -82,6 +82,23 @@ internal class Program
         }
         #endregion
 
+        #region Question 9
+        // Write a method bool TryGetPrice(string title, out double price) that returns true and
+        // sets price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.
+        // Call it 1 and print the price if found Write a method PrintBookInfo(string title, int
+        // pages = 300) where pages is optional. Call it once with only a title, and once passing
+        // both a title and pages.
+        {
+            if (TryGetPrice("Clean Code", out double price))
+                Console.WriteLine($"found, price = {price}");
+            else
+                Console.WriteLine("not found");
+
+            if (!TryGetPrice("Unknown Book", out double missing))
+                Console.WriteLine($"not found, price = {missing}");
+        }
+        #endregion
+
 
     }
 
