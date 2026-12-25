@@ -119,6 +119,13 @@ internal class Program
             PrintBookInfo("Refactoring", 448);
         }
         #endregion
+        #region Question 11
+        // Using the PrintBookInfo method from the question above, call it by naming the parameters,
+        // passing pages before title.
+        {
+            PrintBookInfo(pages: 464, title: "Clean Code");
+        }
+        #endregion
     #region Question 10 helpers
     private static void PrintBookInfo(string title, int pages = 300) =>
         Console.WriteLine($"Book info: {title}, {pages} pages");
