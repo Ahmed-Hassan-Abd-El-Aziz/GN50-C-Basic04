@@ -61,6 +61,16 @@ internal class Program
         }
         #endregion
 
+        #region Question 7
+        // Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call
+        // it and print pages afterward. How is the result different from question 5?
+        {
+            int pages = 400;
+            AddBonusPagesByRef(ref pages);
+            Console.WriteLine($"after AddBonusPagesByRef(ref pages): pages = {pages} (changed)");
+        }
+        #endregion
+
 
     }
 
