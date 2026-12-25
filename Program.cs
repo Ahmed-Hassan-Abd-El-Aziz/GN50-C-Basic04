@@ -63,6 +63,17 @@ internal class Program
             Console.WriteLine($"after ApplyDiscount(prices): prices[0] = {prices[0]} (changed - same array)");
         }
         #endregion
+        #region Question 7
+        // Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call
+        // it and print pages afterward. How is the result different from question 5?
+        {
+            // Expected: 450. ref passes the variable itself, so the change reaches the caller.
+            static void AddBonusPagesByRef(ref int pages) => pages += 50;
+            int pages = 400;
+            AddBonusPagesByRef(ref pages);
+            Console.WriteLine($"after AddBonusPagesByRef(ref pages): {pages} (changed - ref passes the variable)");
+        }
+        #endregion
     #region Question 10 helpers
     private static void PrintBookInfo(string title, int pages = 300) =>
         Console.WriteLine($"Book info: {title}, {pages} pages");
