@@ -50,6 +50,19 @@ internal class Program
             Console.WriteLine($"after AddBonusPages(pages): {pages} (unchanged - the method got a copy)");
         }
         #endregion
+        #region Question 6
+        // Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it
+        // with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect
+        // to see, and why?
+        {
+            // Expected: 20.5. The reference is copied, but both names point at the same array, so
+            // the contents change for the caller too.
+            static void ApplyDiscount(double[] prices) => prices[0] -= 5;
+            double[] prices = { 25.5, 40.0 };
+            ApplyDiscount(prices);
+            Console.WriteLine($"after ApplyDiscount(prices): prices[0] = {prices[0]} (changed - same array)");
+        }
+        #endregion
     #region Question 10 helpers
     private static void PrintBookInfo(string title, int pages = 300) =>
         Console.WriteLine($"Book info: {title}, {pages} pages");
