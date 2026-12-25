@@ -1,0 +1,121 @@
+namespace GN50_C_Basic04_C_Basic04;
+
+// Shape required by the instructor's recording: one repository per assignment, each answer
+// inside a #region Question N block with the question text from the sheet above it.
+internal class Program
+{
+    static void Main(string[] args)
+    {
+    }
+
+
+    }
+
+
+    private static void Section(string title) => Console.WriteLine($"\n=== {title} ===");
+
+    // Q1: one-dimensional array.
+    private static void Q01_OneDimensionalArray()
+    {
+        Section("Q1 - double[] prices");
+        double[] prices = { 25.5, 40.0, 33.75 };
+        Console.WriteLine($"prices[1] = {prices[1]}");
+    }
+
+
+    private static void PrintWelcomeMessage() => Console.WriteLine("Welcome to the Library!");
+
+    // Q4: method with one parameter.
+    private static void Q04_PrintBookTitle()
+    {
+        Section("Q4 - PrintBookTitle");
+        PrintBookTitle("Clean Code");
+    }
+
+
+    private static void PrintBookTitle(string title) => Console.WriteLine("Book title: " + title);
+
+    // Q5: value type is passed by value, the caller's variable does not change.
+    private static void Q05_ValueParameter()
+    {
+        Section("Q5 - value parameter");
+        int pages = 400;
+        AddBonusPages(pages);
+        Console.WriteLine($"after AddBonusPages(pages): pages = {pages} (unchanged, it was a copy)");
+    }
+
+
+    private static void AddBonusPages(int pages) => pages += 50;
+
+    // Q6: the reference is copied, but it points to the same array, so the contents change.
+    private static void Q06_ReferenceTypeParameter()
+    {
+        Section("Q6 - reference type parameter");
+        double[] prices = { 25.5, 40.0 };
+        ApplyDiscount(prices);
+        Console.WriteLine($"after ApplyDiscount(prices): prices[0] = {prices[0]} (changed, same array)");
+    }
+
+
+    private static void ApplyDiscount(double[] prices) => prices[0] -= 5;
+
+    // Q7: ref passes the variable itself.
+    private static void Q07_RefParameter()
+    {
+        Section("Q7 - ref parameter");
+        int pages = 400;
+        AddBonusPagesByRef(ref pages);
+        Console.WriteLine($"after AddBonusPagesByRef(ref pages): pages = {pages} (changed)");
+    }
+
+
+    private static void AddBonusPagesByRef(ref int pages) => pages += 50;
+
+    // Q8: ref lets the method replace the whole array.
+    private static void Q08_ReplaceArrayByRef()
+    {
+        Section("Q8 - replacing an array through ref");
+        double[] prices = { 25.5, 40.0, 33.75 };
+        ReplaceArray(ref prices);
+        Console.WriteLine($"prices.Length = {prices.Length}, first = {prices[0]}");
+    }
+
+
+    private static void ReplaceArray(ref double[] prices) => prices = new[] { 10.0, 12.5, 15.0 };
+
+    // Q9: out returns a value through a parameter.
+    private static void Q09_OutParameter()
+    {
+        Section("Q9 - out parameter");
+        if (TryGetPrice("Clean Code", out double price))
+            Console.WriteLine($"found, price = {price}");
+        else
+            Console.WriteLine("not found");
+
+        if (!TryGetPrice("Unknown Book", out double missing))
+            Console.WriteLine($"not found, price = {missing}");
+    }
+
+
+    private static bool TryGetPrice(string title, out double price)
+    {
+        if (title == "Clean Code")
+        {
+            price = 25.5;
+            return true;
+        }
+        price = 0;
+        return false;
+    }
+
+
+    private static void PrintBookInfo(string title, int pages = 300) =>
+        Console.WriteLine($"{title} - {pages} pages");
+
+    // Q11: named arguments in any order.
+    private static void Q11_NamedArguments()
+    {
+        Section("Q11 - named arguments");
+        PrintBookInfo(pages: 464, title: "Clean Code");
+    }
+}
