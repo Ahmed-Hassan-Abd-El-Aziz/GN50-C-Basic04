@@ -126,6 +126,15 @@ internal class Program
             PrintBookInfo(pages: 464, title: "Clean Code");
         }
         #endregion
+        #region Question 12
+        // Write a method PrintAllTitles(params string[] titles) that prints each title on its own
+        // line. Call it with three book titles.
+        {
+            PrintAllTitles("Clean Code", "Refactoring", "The Pragmatic Programmer");
+        }
+        #endregion
+
+    }
     #region Question 10 helpers
     private static void PrintBookInfo(string title, int pages = 300) =>
         Console.WriteLine($"Book info: {title}, {pages} pages");
